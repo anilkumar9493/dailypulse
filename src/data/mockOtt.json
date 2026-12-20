@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ott-tel-1",
+    "title": "Devara: Echoes of the Coast",
+    "language": "Telugu",
+    "platform": "Netflix",
+    "releaseDate": "Fri, Dec 20",
+    "genre": "Action Drama",
+    "imageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=600&auto=format&fit=crop&q=60",
+    "summary": "A coastal village faces a high-stakes battle between legacy and survival as a fearless leader steps up to protect his people. Streaming in Telugu, Tamil, Hindi, and Malayalam.",
+    "url": "https://www.netflix.com",
+    "category": "movies",
+    "priority": 1
+  },
+  {
+    "id": "ott-tel-2",
+    "title": "Sankranthi Express",
+    "language": "Telugu",
+    "platform": "Aha",
+    "releaseDate": "Fri, Dec 20",
+    "genre": "Family Comedy",
+    "imageUrl": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&auto=format&fit=crop&q=60",
+    "summary": "Three cousins reunite on an overnight train home for the festival, turning a simple journey into a laugh-out-loud ride across Andhra towns.",
+    "url": "https://www.aha.video",
+    "category": "movies",
+    "priority": 1
+  },
+  {
+    "id": "ott-tel-3",
+    "title": "Rayalaseema Files",
+    "language": "Telugu",
+    "platform": "Prime Video",
+    "releaseDate": "Sat, Dec 21",
+    "genre": "Crime Thriller",
+    "imageUrl": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600&auto=format&fit=crop&q=60",
+    "summary": "An investigative journalist uncovers a decades-old mystery while tracking missing case files across Kurnool and Kadapa.",
+    "url": "https://www.primevideo.com",
+    "category": "movies",
+    "priority": 1
+  },
+  {
+    "id": "ott-tel-4",
+    "title": "Godavari Nights",
+    "language": "Telugu",
+    "platform": "Zee5",
+    "releaseDate": "Sun, Dec 22",
+    "genre": "Romantic Drama",
+    "imageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&auto=format&fit=crop&q=60",
+    "summary": "Two aspiring musicians cross paths during a weekend boat festival along the Godavari river and discover second chances.",
+    "url": "https://www.zee5.com",
+    "category": "movies",
+    "priority": 1
+  },
+  {
+    "id": "ott-hin-1",
+    "title": "Metro Pulse",
+    "language": "Hindi",
+    "platform": "Hotstar",
+    "releaseDate": "Fri, Dec 20",
+    "genre": "Suspense Drama",
+    "imageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=600&auto=format&fit=crop&q=60",
+    "summary": "When a power outage traps strangers inside a late-night metro station, hidden links between their lives begin to surface.",
+    "url": "https://www.hotstar.com",
+    "category": "movies",
+    "priority": 2
+  },
+  {
+    "id": "ott-tam-1",
+    "title": "Madurai Horizon",
+    "language": "Tamil",
+    "platform": "Netflix",
+    "releaseDate": "Sat, Dec 21",
+    "genre": "Sports Drama",
+    "imageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&auto=format&fit=crop&q=60",
+    "summary": "An underdog kabaddi coach trains a group of small-town youngsters to compete against national champions.",
+    "url": "https://www.netflix.com",
+    "category": "movies",
+    "priority": 2
+  }
+]

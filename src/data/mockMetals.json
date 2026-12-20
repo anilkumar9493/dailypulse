@@ -1,0 +1,86 @@
+{
+  "currency": "INR",
+  "unit": "1g",
+  "updatedAt": "2026-12-19T05:30:00Z",
+  "history": [
+    { "date": "Dec 13", "gold24k": 7860, "gold22k": 7205, "silver": 95 },
+    { "date": "Dec 14", "gold24k": 7885, "gold22k": 7228, "silver": 96 },
+    { "date": "Dec 15", "gold24k": 7870, "gold22k": 7215, "silver": 97 },
+    { "date": "Dec 16", "gold24k": 7905, "gold22k": 7246, "silver": 99 },
+    { "date": "Dec 17", "gold24k": 7895, "gold22k": 7238, "silver": 98 },
+    { "date": "Dec 18", "gold24k": 7915, "gold22k": 7258, "silver": 99 },
+    { "date": "Dec 19", "gold24k": 7940, "gold22k": 7278, "silver": 98 }
+  ],
+  "locations": [
+    {
+      "state": "Andhra Pradesh",
+      "city": "Kurnool",
+      "gold24k": 7940,
+      "gold24kChange": 25,
+      "gold22k": 7278,
+      "gold22kChange": 20,
+      "silver": 98,
+      "silverChange": -1
+    },
+    {
+      "state": "Andhra Pradesh",
+      "city": "Vijayawada",
+      "gold24k": 7950,
+      "gold24kChange": 25,
+      "gold22k": 7285,
+      "gold22kChange": 20,
+      "silver": 99,
+      "silverChange": -1
+    },
+    {
+      "state": "Andhra Pradesh",
+      "city": "Visakhapatnam",
+      "gold24k": 7948,
+      "gold24kChange": 22,
+      "gold22k": 7283,
+      "gold22kChange": 18,
+      "silver": 99,
+      "silverChange": 0
+    },
+    {
+      "state": "Telangana",
+      "city": "Hyderabad",
+      "gold24k": 7955,
+      "gold24kChange": 30,
+      "gold22k": 7290,
+      "gold22kChange": 25,
+      "silver": 100,
+      "silverChange": -1
+    },
+    {
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "gold24k": 7952,
+      "gold24kChange": 28,
+      "gold22k": 7288,
+      "gold22kChange": 22,
+      "silver": 97,
+      "silverChange": 1
+    },
+    {
+      "state": "Tamil Nadu",
+      "city": "Chennai",
+      "gold24k": 7965,
+      "gold24kChange": 35,
+      "gold22k": 7300,
+      "gold22kChange": 30,
+      "silver": 101,
+      "silverChange": 0
+    },
+    {
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "gold24k": 7935,
+      "gold24kChange": 20,
+      "gold22k": 7274,
+      "gold22kChange": 18,
+      "silver": 96,
+      "silverChange": -1
+    }
+  ]
+}

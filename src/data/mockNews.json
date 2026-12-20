@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mov-1",
+    "title": "Major Telugu Action Drama Announces Worldwide Theatrical Date",
+    "summary": "The makers unveiled a new poster confirming a grand festival release across five languages, with teaser launch set for next week.",
+    "imageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=60",
+    "source": "Cinema Express",
+    "publishedAt": "2026-12-19T05:10:00Z",
+    "url": "https://example.com/movies/telugu-action-drama-date",
+    "category": "movies"
+  },
+  {
+    "id": "mov-2",
+    "title": "OTT Platforms Line Up Fresh Year-End Telugu & Hindi Releases",
+    "summary": "Streaming giants have scheduled a packed slate of thrillers, family dramas, and documentaries ahead of the holiday weekend.",
+    "imageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&auto=format&fit=crop&q=60",
+    "source": "Film Companion",
+    "publishedAt": "2026-12-19T03:45:00Z",
+    "url": "https://example.com/movies/ott-year-end-releases",
+    "category": "movies"
+  },
+  {
+    "id": "mov-3",
+    "title": "Pan-India Sequel Crosses Milestone Box Office Collection in Week One",
+    "summary": "Strong word of mouth in Andhra Pradesh, Telangana, and overseas markets pushed the film past its opening-week benchmark.",
+    "imageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&auto=format&fit=crop&q=60",
+    "source": "Box Office India",
+    "publishedAt": "2026-12-18T17:30:00Z",
+    "url": "https://example.com/movies/pan-india-sequel-milestone",
+    "category": "movies"
+  },
+  {
+    "id": "ind-1",
+    "title": "India Expands High-Speed Rail Corridor Surveys Across Southern States",
+    "summary": "New feasibility studies aim to connect key tier-2 cities with faster intercity rail services and upgraded stations.",
+    "imageUrl": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?w=800&auto=format&fit=crop&q=60",
+    "source": "The Hindu",
+    "publishedAt": "2026-12-19T05:00:00Z",
+    "url": "https://example.com/india/high-speed-rail-surveys",
+    "category": "india"
+  },
+  {
+    "id": "ind-2",
+    "title": "Winter Weather Advisory Issued for North India as Fog Disrupts Morning Travel",
+    "summary": "Meteorological officials advised commuters to check rail and flight schedules as visibility dipped across several plains.",
+    "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&auto=format&fit=crop&q=60",
+    "source": "Indian Express",
+    "publishedAt": "2026-12-19T02:20:00Z",
+    "url": "https://example.com/india/winter-weather-advisory",
+    "category": "india"
+  },
+  {
+    "id": "ind-3",
+    "title": "Renewable Energy Installations Hit Record Quarterly Growth in India",
+    "summary": "Solar parks in Andhra Pradesh, Rajasthan, and Gujarat led the latest addition in clean power capacity this quarter.",
+    "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&auto=format&fit=crop&q=60",
+    "source": "Mint",
+    "publishedAt": "2026-12-18T14:15:00Z",
+    "url": "https://example.com/india/renewable-energy-record",
+    "category": "india"
+  },
+  {
+    "id": "pol-1",
+    "title": "Parliament Winter Session Focuses on Digital Infrastructure Bills",
+    "summary": "Lawmakers debated key provisions on rural broadband expansion, cybersecurity standards, and citizen data safeguards.",
+    "imageUrl": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&auto=format&fit=crop&q=60",
+    "source": "PTI News",
+    "publishedAt": "2026-12-19T04:50:00Z",
+    "url": "https://example.com/politics/parliament-digital-bills",
+    "category": "politics"
+  },
+  {
+    "id": "pol-2",
+    "title": "Andhra Pradesh Cabinet Clears New Industrial Corridor Incentives",
+    "summary": "The state approved land and power policy incentives targeting electronics manufacturing and logistics hubs across Rayalaseema.",
+    "imageUrl": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&auto=format&fit=crop&q=60",
+    "source": "Deccan Chronicle",
+    "publishedAt": "2026-12-19T01:40:00Z",
+    "url": "https://example.com/politics/ap-industrial-corridor",
+    "category": "politics"
+  },
+  {
+    "id": "pol-3",
+    "title": "Election Commission Reviews Digital Voter List Update Drive",
+    "summary": "Citizens can verify and update address details online as part of the nationwide summary revision campaign.",
+    "imageUrl": "https://images.unsplash.com/photo-1494172961521-33799ddd43a5?w=800&auto=format&fit=crop&q=60",
+    "source": "Times of India",
+    "publishedAt": "2026-12-18T16:00:00Z",
+    "url": "https://example.com/politics/voter-list-update-drive",
+    "category": "politics"
+  },
+  {
+    "id": "tech-1",
+    "title": "Lightweight AI Coding Assistants See Rapid Adoption Among Indian Startups",
+    "summary": "Engineering teams report faster code reviews and prototyping by pairing local editors with modern workflow agents.",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=60",
+    "source": "TechCrunch",
+    "publishedAt": "2026-12-19T05:20:00Z",
+    "url": "https://example.com/tech/ai-coding-assistants-india",
+    "category": "tech"
+  },
+  {
+    "id": "tech-2",
+    "title": "Next.js App Router Updates Bring Faster Builds and Simpler Caching",
+    "summary": "Developers migrating from traditional React SPAs highlight cleaner routing and improved out-of-the-box performance.",
+    "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&auto=format&fit=crop&q=60",
+    "source": "Vercel Blog",
+    "publishedAt": "2026-12-19T03:05:00Z",
+    "url": "https://example.com/tech/nextjs-app-router-updates",
+    "category": "tech"
+  },
+  {
+    "id": "tech-3",
+    "title": "Budget 5G Smartphones in India Cross New Battery and Display Benchmarks",
+    "summary": "Sub-20K devices are now adopting AMOLED displays, faster charging, and longer software update commitments.",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop&q=60",
+    "source": "Gadgets 360",
+    "publishedAt": "2026-12-18T18:10:00Z",
+    "url": "https://example.com/tech/budget-5g-smartphones",
+    "category": "tech"
+  }
+]
