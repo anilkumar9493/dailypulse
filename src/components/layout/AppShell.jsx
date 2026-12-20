@@ -29,7 +29,7 @@ export function AppShell({ navbar, ticker, footer, mobileNav, children }) {
     <>
       {navbar}
       {ticker}
-      <main className="mx-auto w-full max-w-[1440px] flex-1 px-4 py-4 sm:px-6 sm:py-5">
+      <main className="mx-auto w-full max-w-[1280px] flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
         {children}
       </main>
       {footer}

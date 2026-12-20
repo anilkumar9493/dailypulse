@@ -5,8 +5,8 @@ export default function manifest() {
     description: "Daily news & Gold/Silver rates at a glance",
     start_url: "/",
     display: "standalone",
-    background_color: "#eef3f7",
-    theme_color: "#27374d",
+    background_color: "#f8fafc",
+    theme_color: "#0f172a",
     icons: [
       {
         src: "/icon.svg",

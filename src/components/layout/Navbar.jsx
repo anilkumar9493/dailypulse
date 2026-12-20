@@ -35,14 +35,14 @@ export function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-soft/35 bg-gradient-to-r from-white via-[#eef3f7] to-[#dde6ed]/90 shadow-[0_2px_10px_rgba(39,55,77,0.08)] backdrop-blur-md dark:border-steel/40 dark:from-[#121b26] dark:via-[#27374d] dark:to-[#3d566d] dark:shadow-[0_2px_12px_rgba(0,0,0,0.3)]">
-      <div className="mx-auto flex h-[64px] max-w-[1440px] items-center justify-between gap-4 px-4 sm:px-6">
+    <header className="sticky top-0 z-40 border-b border-mist bg-white/95 backdrop-blur-md dark:border-white/10 dark:bg-navy-darkest/95">
+      <div className="mx-auto flex h-[64px] max-w-[1280px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           className="group flex shrink-0 items-center gap-2.5"
           onClick={() => setMobileOpen(false)}
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-navy text-mist shadow-sm transition group-hover:bg-steel dark:bg-mist dark:text-navy dark:group-hover:bg-white">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-accent text-white shadow-sm transition group-hover:opacity-90 dark:bg-accent dark:text-white">
             <Newspaper className="h-[18px] w-[18px]" />
           </span>
           <span className="text-[19px] font-bold tracking-tight text-navy dark:text-white">
@@ -60,23 +60,23 @@ export function Navbar() {
                 className={`relative flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] transition-colors ${
                   active
                     ? "font-semibold text-navy dark:text-white"
-                    : "font-medium text-steel hover:bg-mist-light/70 hover:text-navy dark:text-slate-soft dark:hover:bg-steel/25 dark:hover:text-mist"
+                    : "font-medium text-steel hover:bg-mist-light hover:text-navy dark:text-slate-soft dark:hover:bg-white/5 dark:hover:text-white"
                 }`}
               >
                 <CategoryIcon
                   name={link.href}
                   className={`h-3.5 w-3.5 transition-colors ${
-                    active ? "text-navy dark:text-mist" : "text-slate-soft"
+                    active ? "text-accent dark:text-emerald-400" : "text-slate-soft"
                   }`}
                 />
                 <span>{t(link.labelKey)}</span>
                 {link.href === "/saved" && savedCount > 0 && (
-                  <span className="inline-flex min-w-[18px] items-center justify-center rounded-full bg-navy px-1.5 py-0.5 text-[10px] font-bold leading-none text-mist dark:bg-mist dark:text-navy">
+                  <span className="inline-flex min-w-[18px] items-center justify-center rounded-full bg-accent px-1.5 py-0.5 text-[10px] font-bold leading-none text-white">
                     {savedCount}
                   </span>
                 )}
                 {active && (
-                  <span className="absolute bottom-0.5 left-3 right-3 h-[2px] rounded-full bg-navy dark:bg-mist" />
+                  <span className="absolute bottom-0 left-3 right-3 h-[2px] rounded-full bg-accent dark:bg-emerald-400" />
                 )}
               </Link>
             );

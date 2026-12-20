@@ -48,7 +48,7 @@ export function NewsCard({ article, onBookmarkChange }) {
   };
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-soft/45 bg-white shadow-sm transition duration-200 hover:border-steel/55 hover:shadow-md sm:flex-row dark:border-steel/45 dark:bg-navy">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-mist bg-white transition duration-200 hover:border-slate-soft/70 hover:shadow-[0_10px_28px_-14px_rgba(15,23,42,0.16)] sm:flex-row dark:border-white/10 dark:bg-navy">
       <div className="relative h-44 w-full shrink-0 overflow-hidden bg-mist sm:h-auto sm:w-44 dark:bg-navy-deep">
         <SafeImage
           src={article.imageUrl}
@@ -59,7 +59,7 @@ export function NewsCard({ article, onBookmarkChange }) {
         />
       </div>
 
-      <div className="flex min-w-0 flex-1 flex-col p-4 sm:p-5">
+      <div className="flex min-w-0 flex-1 flex-col p-5">
         <div className="mb-2 flex items-center justify-between gap-2 text-xs">
           <span className="truncate font-semibold text-steel dark:text-slate-soft">
             {article.source}
@@ -76,21 +76,21 @@ export function NewsCard({ article, onBookmarkChange }) {
           rel="noopener noreferrer"
           className="text-left"
         >
-          <h3 className="mb-2 line-clamp-2 text-[15px] font-bold leading-snug text-navy transition group-hover:text-steel dark:text-mist dark:group-hover:text-white">
+          <h3 className="mb-2 line-clamp-2 text-[15.5px] font-bold leading-snug text-navy transition group-hover:text-accent dark:text-mist dark:group-hover:text-emerald-300">
             {article.title}
           </h3>
         </a>
 
-        <p className="mb-3 line-clamp-2 flex-1 text-xs leading-relaxed text-steel sm:text-sm dark:text-slate-soft">
+        <p className="mb-4 line-clamp-2 flex-1 text-xs leading-relaxed text-steel sm:text-[13.5px] dark:text-slate-soft">
           {article.summary}
         </p>
 
-        <div className="mt-auto flex items-center justify-between gap-2 border-t border-mist pt-3 dark:border-steel/35">
+        <div className="mt-auto flex items-center justify-between gap-2 border-t border-mist pt-3 dark:border-white/10">
           <a
             href={article.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-xs font-semibold text-navy transition hover:text-steel dark:text-mist dark:hover:text-white"
+            className="inline-flex items-center gap-1 text-xs font-semibold text-accent transition hover:opacity-80 dark:text-emerald-400"
           >
             {dict.news.readMore}
             <ExternalLink className="h-3.5 w-3.5" />
@@ -102,8 +102,8 @@ export function NewsCard({ article, onBookmarkChange }) {
             aria-label={saved ? dict.news.saved : dict.news.save}
             className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs font-medium transition ${
               saved
-                ? "bg-navy text-mist dark:bg-mist dark:text-navy"
-                : "bg-mist-light text-navy hover:bg-mist dark:bg-navy-deep dark:text-slate-soft dark:hover:bg-steel/40 dark:hover:text-mist"
+                ? "bg-accent text-white"
+                : "bg-mist-light text-steel hover:bg-mist hover:text-navy dark:bg-white/5 dark:text-slate-soft dark:hover:bg-white/10 dark:hover:text-white"
             }`}
           >
             {saved ? (

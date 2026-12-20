@@ -16,7 +16,7 @@ export function SafeImage({
 
   if (!src || failed) {
     return (
-      <div className="flex h-full w-full flex-col items-center justify-center gap-1 bg-gradient-to-br from-navy via-[#344960] to-steel p-2 text-center text-mist/90">
+      <div className="flex h-full w-full flex-col items-center justify-center gap-1 bg-gradient-to-br from-navy via-navy-deep to-steel p-2 text-center text-mist/90">
         <CategoryIcon
           name={category}
           className={compact ? "h-4 w-4 opacity-85" : "h-7 w-7 opacity-85"}

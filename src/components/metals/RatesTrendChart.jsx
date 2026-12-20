@@ -123,8 +123,8 @@ export function RatesTrendChart({ history = [], city = "Kurnool" }) {
         >
           <defs>
             <linearGradient id="pulseRateGradient" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#526d82" stopOpacity="0.32" />
-              <stop offset="100%" stopColor="#dde6ed" stopOpacity="0.02" />
+              <stop offset="0%" stopColor="var(--color-steel)" stopOpacity="0.32" />
+              <stop offset="100%" stopColor="var(--color-mist)" stopOpacity="0.02" />
             </linearGradient>
           </defs>
 

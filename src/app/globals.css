@@ -4,13 +4,15 @@
 
 @theme inline {
   --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
-  --color-navy: #27374d;
-  --color-navy-deep: #192433;
-  --color-navy-darkest: #121b26;
-  --color-steel: #526d82;
-  --color-slate-soft: #9db2bf;
-  --color-mist: #dde6ed;
-  --color-mist-light: #eef3f7;
+  --color-navy: #0f172a;
+  --color-navy-deep: #0f141e;
+  --color-navy-darkest: #080b12;
+  --color-steel: #475569;
+  --color-slate-soft: #94a3b8;
+  --color-mist: #e2e8f0;
+  --color-mist-light: #f8fafc;
+  --color-accent: #0f766e;
+  --color-gold: #b45309;
 }
 
 html,

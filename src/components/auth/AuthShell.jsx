@@ -83,7 +83,7 @@ export function AuthShell({ title, subtitle, children }) {
 
       <main className="relative z-10 mx-auto flex w-full max-w-[1160px] flex-1 items-center justify-center px-4 py-6 sm:px-6 lg:px-8 lg:py-10">
         <div className="grid w-full overflow-hidden rounded-3xl border border-slate-soft/35 bg-white/95 shadow-[0_24px_60px_-20px_rgba(25,36,51,0.22)] backdrop-blur-md lg:grid-cols-[1.05fr_1fr] dark:border-steel/40 dark:bg-navy/90 dark:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)]">
-          <aside className="relative hidden flex-col justify-between overflow-hidden bg-gradient-to-br from-[#121b26] via-[#27374d] to-[#3c5670] p-10 text-mist lg:flex">
+          <aside className="relative hidden flex-col justify-between overflow-hidden bg-gradient-to-br from-navy-darkest via-navy to-steel p-10 text-mist lg:flex">
             <div
               className="pointer-events-none absolute inset-0 opacity-[0.07]"
               style={{
